@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+    color: aqua;
+}
+h1{
+    text-align: center;
+}
+
+.games{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    
+    
+}
+.number-guess,.reaction-test{
+    border-radius: 20px;
+    background-color: rgb(28, 0, 171);
+    padding: 20px;
+    border: solid 12px aqua;
+}
+
+.games button{
+    padding: 5px;
+    border-radius: 12px;
+    color: aqua;
+    background-color: blue;
+    border: solid 4px aqua;
+}
+.games button:hover{
+    background-color: rgb(255, 0, 0);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+

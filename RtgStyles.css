@@ -1,0 +1,154 @@
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overscroll-behavior: none;
+}
+
+#username-popup{
+
+    
+    flex-direction: column;
+    background: linear-gradient( #040007, #2d0b44, #572975 );
+    transform: translate(13px);
+    color: white;
+    box-shadow: 
+    0 0 10px blue,
+    0 0 20px #800080,
+    0 0 40px red;
+    border-radius: 15px;
+    
+
+}
+#username-popup input{
+    margin-right: 12px;
+    font-size: 16px;
+    padding:6px;
+    border-radius: 15px;
+    border: solid 2px red;
+    background: linear-gradient( #040007, #2d0b44, #572975) ;
+    color: white;
+
+    
+
+}
+input:focus{
+    outline:none;
+    border: solid 2px red;
+}
+
+#username-popup button{
+    color: white;
+    background: linear-gradient(to right , #040007, #2d0b44, #572975 );
+    border: solid 2px red ;
+    border-radius: 12px;
+    padding: 6px;
+}
+
+#username-popup button:hover{
+    color: white;
+    background: linear-gradient(to right ,  #5f0404, #da1806 );
+    transform: scale(1.1);
+}
+#username-popup button:active{
+    background: linear-gradient( #040007, #2d0b44, #e00e0e);
+    
+    
+    
+
+}
+
+body {
+    overflow-x: hidden;
+}
+html {
+    touch-action: manipulation;
+}
+body{
+    background: linear-gradient( #040007, #2d0b44, #572975 );
+    padding: 12px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1{
+    font-size: 50px;
+    color: white;
+}
+
+.clicker-text{
+    background: linear-gradient(to right, #a855f7, #38bdf8 );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+
+.timerimage img{
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.clickarena{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:  30px 0;
+
+}
+.score-arena{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 350px;
+    
+    max-width: 90%;
+    gap: 60px;
+    margin-top: 20px;
+    color: white;
+    border: solid 4px rgb(255, 255, 255);
+    border-radius: 12px;
+    margin: 20px auto;
+    background: linear-gradient( #040007, #2d0b44, #572975);
+    box-shadow: 
+        0 0 10px #4800ff,
+        0 0 20px #da0071,
+        0 0 40px #7c3aed;
+    color: rgb(255, 255, 255);
+
+    
+    
+    
+}
+.score-arena h3{
+    font-size: 24px;
+}
+
+.clickarena button{
+
+background: linear-gradient(#040007, #2d0b44, #572975);
+   box-shadow: 
+        0 0 10px #ff00bf,
+        0 0 20px #da0071,
+        0 0 40px #7c3aed;
+    color: rgb(227, 207, 207);
+    padding: 120px 120px;
+    display: block;
+    
+    border: solid 4px  ;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 18px;
+}
+.clickarena button:active{
+    background: linear-gradient( #9eaa16, #a86d14 ) !important;
+    
+
+}

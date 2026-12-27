@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ReactionTestGame</title>
+    <link rel="stylesheet" href="RtgStyles.css">
+</head>
+<body>
+
+    <dialog id = "username-popup">
+        <h2 id="dialog-text">Please enter a username</h2>
+
+        <form>
+            <input id = "username-input" placeholder="Enter Username"type="text" required>
+            <button id = "subusername" type="button" >Play</button>
+
+        </form>
+    </dialog>
+    
+    <div class="timerimage">
+        <img src="Neon Gradient Speed Stopwatch Icon.png" alt="timer icon">
+    </div>
+    <h1> Reaction Time <span class="clicker-text"> Clicker</span></h1>
+
+    <div class="clickarena">
+        <button id = "clicker">
+            Click to start
+        </button>
+        
+        
+    </div>
+
+    <div class="score-arena">
+
+        <div class="highest-score">
+            <h2>
+                Best Time  🏆
+            </h2>
+            <h3 id="highest-score">
+                -- ms
+            </h3>
+
+        </div>
+        <div class="your-score">
+            <h2> 
+                Your Time ⚡
+            </h2>
+            <h3 id="your-score">
+                -- ms
+            </h3>
+
+        </div>
+
+    </div>
+
+</body>
+
+
+<script type="module" src="Rtg.js"></script>
+</html>
