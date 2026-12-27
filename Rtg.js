@@ -1,5 +1,5 @@
 
-import { saveScore } from "../firebase.js";
+import { saveScore } from "firebase.js";
 
 
 let playername = "";
