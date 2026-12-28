@@ -47,6 +47,7 @@ Submit.addEventListener("click", function()
     else{
         playername = usernameinput.value.trim();
         popup.close();
+        UpdateLeaderBoard();
        
 
     }
@@ -141,6 +142,7 @@ clicker.addEventListener("click", function () {
     }
 
     else if (gameState === "finished") {
+        UpdateLeaderBoard();
         clicker.textContent = "Click to start";
         clicker.style.background = "linear-gradient( #040007, #2d0b44, #572975)";
         starttime = 0;
@@ -153,20 +155,24 @@ clicker.addEventListener("click", function () {
 
 });
 
-const {scores, names} = await getscores();
-scores.reverse();
-names.reverse();
+async function UpdateLeaderBoard(){
+    const {scores, names} = await getscores();
+    scores.reverse();
+    names.reverse();
+    
+    dbname1.textContent = names[0] 
+    dbname2.textContent = names[1] 
+    dbname3.textContent = names[2] 
+    dbname4.textContent = names[3]
+    dbname5.textContent = names[4]
+    
+    dbscore1.textContent = scores[0] + "ms";
+    dbscore2.textContent = scores[1] + "ms";
+    dbscore3.textContent = scores[2] + "ms";
+    dbscore4.textContent = scores[3] + "ms";
+    dbscore5.textContent = scores[4] + "ms";
+    }
+    
 
-dbname1.textContent = names[0] 
-dbname2.textContent = names[1] 
-dbname3.textContent = names[2] 
-dbname4.textContent = names[3]
-dbname5.textContent = names[4]
-
-dbscore1.textContent = scores[0] + "ms";
-dbscore2.textContent = scores[1] + "ms";
-dbscore3.textContent = scores[2] + "ms";
-dbscore4.textContent = scores[3] + "ms";
-dbscore5.textContent = scores[4] + "ms";
 
 
