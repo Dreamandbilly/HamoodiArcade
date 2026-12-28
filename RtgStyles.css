@@ -1,12 +1,6 @@
 
 
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    min-height: 100%;
-    overscroll-behavior: none;
-}
+
 
 #username-popup{
 
@@ -71,7 +65,7 @@ body{
     background: linear-gradient( #040007, #2d0b44, #572975 );
     padding: 12px;
     text-align: center;
-    min-height: 100vh;
+    
 }
 
 h1{
@@ -122,6 +116,7 @@ h1{
         0 0 20px #da0071,
         0 0 40px #7c3aed;
     color: rgb(255, 255, 255);
+    
 
     
     
@@ -151,4 +146,40 @@ background: linear-gradient(#040007, #2d0b44, #572975);
     background: linear-gradient( #9eaa16, #a86d14 ) !important;
     
 
+}
+
+.leaderboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 600px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 15px;
+    border: solid 4px rgb(0, 255, 213);
+    border-radius: 18px;
+    box-shadow:
+        0 0 10px #00ffc3,
+        0 0 20px #da0071,
+        0 0 40px #7c3aed;
+    color: rgb(227, 207, 207);
+    font-size: 20px;
+}
+.leaderboard-header,
+.leaderboard-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 8px 15px;
+    box-sizing: border-box;
+}
+.leaderboard-header {
+    font-weight: bold;
+    border-bottom: 1px solid #00ffc3;
+}
+.leaderboard-row {
+    margin-top: 8px;
+    border-radius: 8px;
 }

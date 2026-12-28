@@ -1,6 +1,6 @@
 
 import { saveScore } from "./firebase.js";
-
+import { getscores } from "./firebase.js";
 
 let playername = "";
 
@@ -9,6 +9,32 @@ const Submit = document.getElementById("subusername")
 const usernameinput = document.getElementById("username-input");
 const headingtext = document.getElementById("dialog-text");
 popup.showModal();
+
+const dbname1 = document.getElementById("dbname1")
+const dbname2 = document.getElementById("dbname2")
+const dbname3 = document.getElementById("dbname3")
+const dbname4 = document.getElementById("dbname4")
+const dbname5 = document.getElementById("dbname5")
+const dbscore1 = document.getElementById("dbscore1")
+const dbscore2 = document.getElementById("dbscore2")
+const dbscore3 = document.getElementById("dbscore3")
+const dbscore4 = document.getElementById("dbscore4")
+const dbscore5 = document.getElementById("dbscore5")
+
+
+
+
+
+
+
+
+
+
+const dbscore = document.getElementById("dbscore");
+
+
+
+
 
 Submit.addEventListener("click", function()
 {
@@ -126,3 +152,21 @@ clicker.addEventListener("click", function () {
     
 
 });
+
+const {scores, names} = await getscores();
+scores.reverse();
+names.reverse();
+
+dbname1.textContent = names[0] 
+dbname2.textContent = names[1] 
+dbname3.textContent = names[2] 
+dbname4.textContent = names[3]
+dbname5.textContent = names[4]
+
+dbscore1.textContent = scores[0] + "ms";
+dbscore2.textContent = scores[1] + "ms";
+dbscore3.textContent = scores[2] + "ms";
+dbscore4.textContent = scores[3] + "ms";
+dbscore5.textContent = scores[4] + "ms";
+
+

@@ -1,41 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>ReactionTestGame</title>
     <link rel="stylesheet" href="RtgStyles.css">
 </head>
+
 <body>
 
-    <dialog id = "username-popup">
+    <dialog id="username-popup">
         <h2 id="dialog-text">Please enter a username</h2>
 
         <form>
-            <input id = "username-input" placeholder="Enter Username"type="text" required>
-            <button id = "subusername" type="button" >Play</button>
+            <input id="username-input" placeholder="Enter Username" type="text" required>
+            <button id="subusername" type="button">Play</button>
 
         </form>
     </dialog>
-    
+
     <div class="timerimage">
         <img src="Neon Gradient Speed Stopwatch Icon.png" alt="timer icon">
     </div>
     <h1> Reaction Time <span class="clicker-text"> Clicker</span></h1>
 
     <div class="clickarena">
-        <button id = "clicker">
+        <button id="clicker">
             Click to start
         </button>
-        
-        
+
+
     </div>
 
     <div class="score-arena">
 
         <div class="highest-score">
             <h2>
-                Best Time  🏆
+                Best Time 🏆
             </h2>
             <h3 id="highest-score">
                 -- ms
@@ -43,7 +45,7 @@
 
         </div>
         <div class="your-score">
-            <h2> 
+            <h2>
                 Your Time ⚡
             </h2>
             <h3 id="your-score">
@@ -53,12 +55,60 @@
         </div>
 
     </div>
+    <div class="leaderboard">
+        <h2>leaderboard</h2>
+        <div class="leaderboard-header" >
+            <span>Rank</span>
+            <span>Playername</span>
+            <span>Score</span>
+            <span>Date</span>
+        </div>
+
+        <div class="leaderboard-row">
+            <span>1</span>
+            <span id ="dbname1">Dev</span>
+            <span id="dbscore1">200ms</span>
+            <span id="dbdate1">26/12/2026</span>
+        </div>
+
+        <div class="leaderboard-row">
+            <span>2</span>
+            <span id="dbname2">The Dev</span>
+            <span id="dbscore2">200ms</span>
+            <span id="dbdate2">26/12/2026</span>
+
+        </div>
+
+        <div class="leaderboard-row">
+            <span>3</span>
+            <span id="dbname3">The Dev</span>
+            <span id="dbscore3">200ms</span>
+            <span id="dbdate3">26/12/2026</span>
+
+        </div>
+
+        <div class="leaderboard-row">
+            <span>4</span>
+            <span id="dbname4">The Dev</span>
+            <span id="dbscore4">200ms</span>
+            <span id="dbdate4">26/12/2026</span>
+
+        </div>
+
+        <div class="leaderboard-row" id="player5">
+            <span>5</span>
+            <span id="dbname5">The Dev</span>
+            <span id="dbscore5">200ms</span>
+            <span id="dbdate5">26/12/2026</span>
+
+        </div>
+
+    </div>
 
 </body>
 
 
 <script type="module" src="Rtg.js"></script>
-<script type="module" src="./firebase.js"></script>
+<script type="module" src="firebase.js"></script>
 
-    
 </html>

@@ -1,8 +1,12 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
 import {
     getFirestore,
+    orderBy,
+    query,
     collection,
     addDoc,
+    limit,
+    getDocs,
     serverTimestamp
 } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 // TODO: Add SDKs for Firebase products that you want to use
@@ -44,5 +48,30 @@ export async function saveScore(name, score) {
 
     }
 }
+
+
+export async function getscores() {
+    const q = query(
+        collection(db, "scores"),
+        orderBy("score", "desc"),
+        
+        
+    );
+    const snapshot = await getDocs(q);
+
+    const scores = snapshot.docs.map(doc => doc.data().score)
+    const names = snapshot.docs.map(doc => doc.data().name)
+
+    return {scores,names};
+
+    
+
+
+}
+
+
+
+
+
 
 
